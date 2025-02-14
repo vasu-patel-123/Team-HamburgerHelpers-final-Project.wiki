@@ -12,4 +12,4 @@ When questions arise, directing the question at the specific is preferred, but o
 
 ## Meetings:
 
-Team meetings will occur Mondays 3-3:30pm, Tuesdays for 4:45-5:15pm after class, Wednesdays at 5-6pm for an hour, and whenever availability presents itself.
+Team meetings will occur Mondays 3-3:30pm, Tuesdays for 4:45-5:15pm after class, Wednesdays at 5-6pm, and whenever availability presents itself.
