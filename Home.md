@@ -8,6 +8,10 @@ Using @team-h/@everyone in the discord should only be used when whenever a meeti
 
 Active hours Mon.-Fri. 10am-5pm text messages should be replied 1 hour
 
+Jaron takes control if both Pm and Designer are missing.
+
+Members should notify the chat at least 1 hour before the meeting if they cannot make it. They should also take it upon themselves to check the Notion and Github wiki for any revisions.
+
 When questions arise, directing the question at the specific is preferred, but others may chime in if they have  knowledge on the matter.
 
 ---
