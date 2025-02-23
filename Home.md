@@ -17,7 +17,7 @@ When questions arise, directing the question at the specific is preferred, but o
 ---
 
 ## Meetings:
-
+Team meetings will occur on Zoom or in classroom:
 Sunday meeting: 2pm (debrief, quality checks)
 
 Monday: 3-30pm (casual check in, finalize homework documents)
