@@ -6,6 +6,8 @@ Timeliness of replies should be at max no longer than 24hrs. Periodically throug
 
 Using @team-h/@everyone in the discord should only be used when whenever a meeting is present, something that concerns everyone, fire memes,  and other major issues relating to the project.
 
+Active hours Mon.-Fri. 10am-5pm text messages should be replied 1 hour
+
 When questions arise, directing the question at the specific is preferred, but others may chime in if they have  knowledge on the matter.
 
 ---
