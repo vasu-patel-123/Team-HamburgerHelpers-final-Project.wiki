@@ -31,5 +31,5 @@
 
 Notes:
 
-- Meeting notes to be documented by: [Note Taker]
+- Meeting notes to be documented by: Garrett
 - Follow-up items will be tracked in Notion tasks
